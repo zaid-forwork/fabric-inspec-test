@@ -34,7 +34,7 @@ void Action() {
   int num_calib_images = 20;
   int num_scan_images = 290;
   int threshold = 80;
-  const char *folder = "images";
+  const char *folder = PROJECT_SOURCE_DIR "/image/sheet_of_light";
   int step = 19;
 
   //--------------------------------------------------------------------------------------------------------
@@ -134,7 +134,7 @@ void Action() {
   Reconstruction(folder, "connection_rod_", ".png", 3, num_scan_images, threshold,
                  intrinsic, distortion, plane, movement, pts, true);
   WritePointCloudPly(pts, "scan.ply");
-  system("scan.ply");
+  // system("scan.ply");
 }
 
 void ShowLinePoints(cv::Mat &image, std::vector<cv::Point> &pts) {

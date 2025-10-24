@@ -48,3 +48,9 @@ add_dev_tool(calibrate_movement Dev calibrate_movement.cc)
 add_dev_tool(scan Dev scan.cc)
 add_dev_tool(demo "" calibrate_sheet_of_light_calplate.cc)
 
+# 为demo目标添加项目源目录路径定义
+target_compile_definitions(demo
+  PRIVATE
+    PROJECT_SOURCE_DIR="${CMAKE_SOURCE_DIR}"
+)
+

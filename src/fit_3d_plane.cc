@@ -48,9 +48,9 @@ void Fit3dPlane(const std::vector<cv::Point3f> &points, cv::Vec4f &plane) {
   }
 
   std::vector<cv::Point3f> laser;
-  laser.push_back({ x0, y0, z0 });
-  laser.push_back({ x1, y1, z1 });
-  laser.push_back({ x2, y2, z2 });
+  laser.push_back({ static_cast<float>(x0), static_cast<float>(y0), static_cast<float>(z0) });
+  laser.push_back({ static_cast<float>(x1), static_cast<float>(y1), static_cast<float>(z1) });
+  laser.push_back({ static_cast<float>(x2), static_cast<float>(y2), static_cast<float>(z2) });
   WritePlanePly(laser, "laser.ply");
 }
 

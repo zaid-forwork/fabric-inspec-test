@@ -30,3 +30,12 @@
 *.exe
 *.out
 *.app
+
+out
+.vscode
+CMakePresets.json
+
+null
+
+image
+

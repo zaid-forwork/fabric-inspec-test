@@ -51,7 +51,7 @@ void GenerateObjectPointsList(std::vector<std::vector<cv::Point3f>> &points, dou
   std::vector<cv::Point3f> p;
   for (int i = 0; i < size.height; ++i) {
     for (int j = 0; j < size.width; ++j) {
-      p.push_back({ j * gap, i * gap, 0.0 });
+      p.push_back({ static_cast<float>(j * gap), static_cast<float>(i * gap), 0.0f });
     }
   }
 
